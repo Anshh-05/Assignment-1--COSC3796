@@ -1,0 +1,41 @@
+[
+  {
+    "direction": "sent",
+    "type": "sessionKey",
+    "from": "Alice",
+    "to": "Bob",
+    "note": "session key sent"
+  },
+  {
+    "direction": "sent",
+    "type": "sessionKey",
+    "from": "Alice",
+    "to": "Bob",
+    "note": "session key sent"
+  },
+  {
+    "direction": "sent",
+    "from": "Alice",
+    "to": "Bob",
+    "ciphertext": "FPnUZjKdvzSUrw==",
+    "iv": "lyaW9X72WVijejZJ",
+    "authTag": "ddWQk4lWD1XgGK8VCSPA+w==",
+    "plaintext": "Hello Bob!"
+  },
+  {
+    "direction": "sent",
+    "type": "sessionKey",
+    "from": "Alice",
+    "to": "Bob",
+    "note": "session key sent"
+  },
+  {
+    "direction": "sent",
+    "from": "Alice",
+    "to": "Bob",
+    "ciphertext": "RiBHgEdOYmA7Ew==",
+    "iv": "YlsMa3ng9laod7v/",
+    "authTag": "z2axs5Ct9XDBC3lFNlznrw==",
+    "plaintext": "Hello Bob!"
+  }
+]
